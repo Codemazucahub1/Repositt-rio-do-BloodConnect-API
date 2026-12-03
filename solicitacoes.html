@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-br"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Solicitações de Doação | BloodConnect</title><link rel="stylesheet" href="menu_doador.css"></head>
+
+<body><header class="navbar-personalizado">
+  <a class="nome-logo" href="menu-doador.html"><img src="Logo_BloodConnect.jpg" alt="Logo BloodConnect" class="logo" onerror="this.style.display='none'">BloodConnect</a>
+  <nav class="menu-links" aria-label="Navegação principal">
+    <a class="link-menu" href="menu-doador.html">Menu</a>
+    <a class="link-menu" href="formulario-doador.html">Meu cadastro</a>
+    <a class="link-menu" href="solicitacoes.html">Solicitações</a>
+    <a class="link-menu" href="menu-instituicao.html">Instituições</a>
+  </nav>
+</header><main>
+
+  <section class="hero"><h1>Solicitações de doação</h1><p>Consulte os pedidos publicados pelas instituições cadastradas.</p></section>
+
+<section class="panel"><div class="form-grid">
+  <div class="field"><label for="filtroTipo">Filtrar por tipo sanguíneo</label><select id="filtroTipo"><option value="">Todos</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>AB+</option><option>AB-</option><option>O+</option><option>O-</option></select></div>
+  <div class="field"><label for="filtroStatus">Filtrar por situação</label><select id="filtroStatus"><option value="">Todas</option><option>Pendente</option><option>Em atendimento</option><option>Concluída</option></select></div>
+</div><div id="listaSolicitacoes" class="request-list"><p class="empty">Carregando solicitações...</p></div></section>
+<div class="notice">Confirme as informações diretamente com a instituição ou hemocentro antes de se deslocar.</div>
+
+</main><footer class="rodape"><div class="rodape-conteudo">
+  <div><h3>BloodConnect ❤️</h3><p>Conectando doadores e instituições.</p><p>Uma doação pode salvar vidas!</p></div>
+  <div class="rodape-links"><h4>Navegação</h4><a href="menu-doador.html">Menu</a><a href="formulario-doador.html">Cadastro do doador</a><a href="solicitacoes.html">Solicitações</a></div>
+  <div><h4>Projeto acadêmico</h4><p>Informações demonstrativas.</p><p>Brasil</p></div>
+</div><div class="rodape-final">© 2026 BloodConnect - Projeto acadêmico</div></footer>
+
+<script src="app.js"></script>
+<script src="solicitacoes.js"></script>
+</body></html>

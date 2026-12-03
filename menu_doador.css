@@ -1,0 +1,424 @@
+
+/* =========================================
+   PALETA DE CORES - BLOODCONNECT
+========================================= */
+
+:root {
+    --vinho: #8B1E2D;
+    --vermelho: #B9374B;
+    --rosa-claro: #F4E3E5;
+    --fundo: #FAF7F5;
+    --branco: #FFFFFF;
+    --texto: #292323;
+    --borda: #D8BFC2;
+    --cinza: #6b6263;
+}
+
+
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--fundo);
+    color: var(--texto);
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================================
+   NAVBAR - BLOODCONNECT
+========================================= */
+
+.navbar-personalizado {
+    background: var(--branco);
+    border-bottom: 1px solid var(--borda);
+    padding: 5px 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Nome e logo */
+.nome-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--vinho);
+    font-family: 'Shantell Sans', cursive;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Imagem da logo */
+.logo {
+    width: 190px;
+    height: 100px;
+    object-fit: contain;
+    border-radius: 30px;
+}
+
+/* Links da navbar */
+.menu-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+/* Botões da navbar */
+.link-menu {
+    display: inline-block;
+    border: none;
+    border-radius: 30px;
+
+    padding: 10px 40px;
+
+    background: var(--vinho);
+    color: var(--branco);
+
+    font-family: 'Smooch Sans', sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Efeito dos botões */
+.link-menu:hover {
+    background: var(--vermelho);
+    color: var(--branco);
+}
+
+
+/* =========================================
+   CONTEÚDO PRINCIPAL
+========================================= */
+
+main {
+    width: min(1100px, 92%);
+    margin: 34px auto 60px;
+    min-height: 55vh;
+}
+
+
+/* =========================================
+   TÍTULO PRINCIPAL
+========================================= */
+
+.hero {
+    text-align: center;
+    color: var(--vinho);
+    margin: 20px auto 30px;
+}
+
+.hero h1 {
+    font-size: clamp(26px, 4vw, 40px);
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: var(--cinza);
+    font-size: 17px;
+}
+
+
+/* =========================================
+   PAINÉIS
+========================================= */
+
+.panel {
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    padding: 26px;
+    box-shadow: 0 8px 24px rgba(80, 25, 35, .07);
+}
+
+.panel h2,
+.panel h3 {
+    color: var(--vinho);
+    margin-top: 0;
+}
+
+
+/* =========================================
+   GRID E CARTÕES
+========================================= */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.action-card {
+    background: var(--rosa-claro);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 24px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.action-card h3 {
+    margin: 0;
+    color: var(--vinho);
+}
+
+.action-card p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   FORMULÁRIOS
+========================================= */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.field.full {
+    grid-column: 1 / -1;
+}
+
+label {
+    font-weight: 700;
+    color: #4a3034;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    border: 1px solid var(--borda);
+    border-radius: 7px;
+    padding: 11px 12px;
+
+    background: var(--fundo);
+    color: var(--texto);
+    font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--vermelho);
+    border-color: var(--vermelho);
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+    flex-wrap: wrap;
+}
+
+
+/* =========================================
+   BOTÕES
+========================================= */
+
+.btn {
+    display: inline-block;
+    border: none;
+    border-radius: 24px;
+    padding: 10px 22px;
+
+    background: var(--vinho);
+    color: var(--branco);
+
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: var(--vermelho);
+    color: var(--branco);
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background: #74696a;
+}
+
+.btn-danger {
+    background: #9c293b;
+}
+
+
+/* =========================================
+   AVISOS E STATUS
+========================================= */
+
+.notice {
+    padding: 12px 15px;
+    background: var(--rosa-claro);
+    border-left: 4px solid var(--vermelho);
+    border-radius: 7px;
+    margin: 16px 0;
+}
+
+.status {
+    display: inline-block;
+    border-radius: 20px;
+    padding: 5px 10px;
+
+    background: var(--rosa-claro);
+    color: var(--vinho);
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   LISTA DE SOLICITAÇÕES
+========================================= */
+
+.request-list {
+    display: grid;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.request-item {
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    padding: 17px;
+    background: var(--branco);
+}
+
+.request-item h3 {
+    margin: 0 0 8px;
+    color: var(--vinho);
+}
+
+.request-item p {
+    margin: 5px 0;
+}
+
+.empty {
+    color: var(--cinza);
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+.rodape {
+    background: var(--vinho);
+    color: var(--branco);
+    padding: 30px 6% 12px;
+}
+
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.rodape h3,
+.rodape h4 {
+    margin: 0 0 10px;
+}
+
+.rodape p {
+    margin: 6px 0;
+}
+
+.rodape-links {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.rodape a {
+    color: var(--branco);
+    text-decoration: none;
+}
+
+.rodape a:hover {
+    text-decoration: underline;
+    color: var(--rosa-claro);
+}
+
+.rodape-final {
+    border-top: 1px solid #c77b85;
+    text-align: center;
+    margin-top: 22px;
+    padding-top: 12px;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .navbar-personalizado {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .logo {
+        width: 150px;
+        height: 85px;
+    }
+
+    .menu-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .link-menu {
+        padding: 10px 20px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .field.full {
+        grid-column: auto;
+    }
+
+    .panel {
+        padding: 19px;
+    }
+
+    .rodape-conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+}

@@ -1,0 +1,292 @@
+
+/* PALETA DE CORES DO BLOODCONNECT */
+:root {
+    --vinho: #8B1E2D;
+    --vermelho: #B9374B;
+    --rosa-claro: #F4E3E5;
+    --fundo: #FAF7F5;
+    --branco: #FFFFFF;
+    --texto: #292323;
+    --borda: #D8BFC2;
+}
+
+/* Logo do BloodConnect */
+.logo {
+    width: 190px;
+    height: 100px;
+    object-fit: contain;
+    border-radius: 30px;
+}
+
+/* Espaçamento dos links do Navbar */
+.menu-links {
+    margin-right: 300px;
+    gap: 70px;
+}
+
+/* Aparência dos botões do Navbar */
+.link-menu {
+    background-color: var(--vinho);
+    border-radius: 30px;
+    padding: 10px 40px !important;
+    color: var(--branco) !important;
+    font-family: 'Smooch Sans', sans-serif;
+    transition: 0.3s;
+}
+
+.link-menu:hover {
+    background-color: var(--vermelho);
+}
+
+/* Navbar */
+.navbar-personalizado {
+    background-color: var(--branco);
+}
+
+/* Nome BloodConnect */
+.nome-logo {
+    font-family: 'Shantell Sans', cursive;
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--vinho);
+    text-decoration: none;
+}
+
+/* Fundo do site */
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+}
+
+/* Frase principal */
+.Frase_site {
+    text-align: center;
+    color: var(--vinho);
+    font-size: 40px;
+    font-family: 'Smooch Sans', sans-serif;
+}
+
+/* Área da imagem e formulário */
+.formulario-container {
+    margin-top: 40px;
+    margin-bottom: 60px;
+}
+
+/* Imagem */
+.Card {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border: 3px solid var(--vinho);
+    border-radius: 10px;
+}
+
+/* Caixa do formulário */
+.card-login {
+    background-color: var(--branco);
+    border: 2px solid var(--borda);
+    border-radius: 10px;
+    padding: 40px;
+    text-align: center;
+    min-height: 265px;
+    margin-left: 20px;
+}
+
+/* Barra Doador e Instituição */
+.titulo-login {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--rosa-claro);
+    margin-bottom: 5px;
+    padding: 5px 15px;
+    gap: 10px;
+    border-radius: 10px;
+}
+
+/* Botões Doador e Instituição */
+.titulo-login button {
+    width: 50%;
+    border: none;
+    background-color: transparent;
+    color: var(--vinho);
+    font-size: 22px;
+    font-weight: bold;
+    padding: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* Botão selecionado */
+.titulo-login button.tipo-selecionado {
+    background-color: var(--vinho);
+    color: var(--branco);
+}
+
+/* Texto abaixo do título */
+.card-login p {
+    margin: 5px 0 10px;
+    color: var(--texto);
+}
+
+/* Campos do formulário */
+.card-login input {
+    display: block;
+    width: 60%;
+    margin: 0 auto 12px;
+    padding: 5px;
+    border: 1px solid var(--borda);
+    border-radius: 6px;
+    background-color: var(--fundo);
+    text-align: center;
+    font-size: 12px;
+    color: var(--texto);
+}
+
+/* Destaque ao clicar nos campos */
+.card-login input:focus {
+    outline: 2px solid var(--vermelho);
+    border-color: var(--vermelho);
+}
+
+/* Área dos botões */
+.botoes-login {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 25px;
+    gap: 5px;
+}
+
+/* Botões */
+.botoes-login button {
+    border: 1px solid var(--vinho);
+    border-radius: 8px;
+    padding: 5px 12px;
+    background-color: var(--vinho);
+    color: var(--branco);
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.botoes-login button:hover {
+    background-color: var(--vermelho);
+}
+
+/* Responsividade */
+@media (max-width: 767px) {
+
+    .Card {
+        height: 250px;
+        margin-bottom: 25px;
+    }
+
+    .card-login {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .card-login input {
+        width: 85%;
+    }
+
+    .Frase_site {
+        font-size: 28px;
+    }
+
+}
+
+
+/* Rodapé */
+.rodape {
+    background-color: #8B1E2D;
+    color: white;
+    padding: 30px 50px 10px;
+    margin-top: 60px;
+}
+
+/* Conteúdo do rodapé */
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* Títulos */
+.rodape h3 {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.rodape h4 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+/* Textos */
+.rodape p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* Links */
+.rodape-links {
+    display: flex;
+    flex-direction: column;
+}
+
+.rodape-links a {
+    color: white;
+    text-decoration: none;
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+.rodape-links a:hover {
+    color: #F4E3E5;
+    text-decoration: underline;
+}
+
+/* Parte inferior */
+.rodape-final {
+    border-top: 1px solid #c77b85;
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 15px;
+}
+
+/* Responsividade */
+@media (max-width: 767px) {
+
+    .rodape {
+        padding: 25px 20px 10px;
+    }
+
+    .rodape-conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+.form-ajustes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.dado-usuario {
+    background-color: #ffffff;
+    border-radius: 9px;
+    box-shadow: 2px 3px 4px #9c1818;
+
+    width: 300px;
+    padding: 3px 10px;
+
+    font-size: 16px;
+    margin-bottom: 28px;
+}

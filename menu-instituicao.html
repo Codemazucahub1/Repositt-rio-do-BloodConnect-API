@@ -1,0 +1,121 @@
+
+<!doctype html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Menu da Instituição | BloodConnect</title>
+    <link rel="stylesheet" href="menu_doador.css">
+</head>
+
+<body>
+
+<header class="navbar-personalizado">
+    <a class="nome-logo" href="menu-instituicao.html">
+        <img src="Logo_BloodConnect.jpg" alt="Logo BloodConnect" class="logo"
+             onerror="this.style.display='none'">
+        BloodConnect
+    </a>
+
+    <nav class="menu-links" aria-label="Navegação principal">
+        <a class="link-menu" href="menu-doador.html">Menu</a>
+        <a class="link-menu" href="#novaSolicitacao">Nova Solicitação</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <h1>Área da Instituição</h1>
+        <p>Publique solicitações e conecte-se à rede de doadores.</p>
+    </section>
+
+    <section class="panel" id="novaSolicitacao">
+        <h2>Nova solicitação</h2>
+
+        <form id="formSolicitacao">
+
+            <div class="field">
+                <label for="solInstituicao">Nome da instituição *</label>
+                <input id="solInstituicao" required>
+            </div>
+
+            <div class="field">
+                <label for="solEmail">E-mail para contato *</label>
+                <input id="solEmail" type="email" required>
+            </div>
+
+            <div class="field">
+                <label for="solTipo">Tipo sanguíneo necessário *</label>
+                <select id="solTipo" required>
+                    <option value="">Selecione</option>
+                    <option>A+</option>
+                    <option>A-</option>
+                    <option>B+</option>
+                    <option>B-</option>
+                    <option>AB+</option>
+                    <option>AB-</option>
+                    <option>O+</option>
+                    <option>O-</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="solClassificacao">Classificação *</label>
+                <select id="solClassificacao" required>
+                    <option>Rotina</option>
+                    <option>Urgente</option>
+                    <option>Emergencial</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="solQuantidade">Quantidade de bolsas *</label>
+                <input id="solQuantidade" type="number" min="1" max="500" required>
+            </div>
+
+            <div class="field">
+                <label for="solCidade">Cidade *</label>
+                <input id="solCidade" required placeholder="Ex.: Guarulhos - SP">
+            </div>
+
+           
+            <div class="form-actions">
+                <button class="btn" type="submit">Enviar solicitação</button>
+                <button class="btn btn-secondary" type="reset">Limpar</button>
+            </div>
+
+            <p id="mensagemSolicitacao" role="status"></p>
+
+        </form>
+    </section>
+
+   
+
+</main>
+
+<footer class="rodape">
+    <div class="rodape-conteudo">
+        <div>
+            <h3>BloodConnect ❤️</h3>
+            <p>Conectando doadores e instituições.</p>
+            <p>Uma doação pode salvar vidas!</p>
+        </div>
+
+        <div>
+            <h4>Projeto acadêmico</h4>
+            <p>Informações demonstrativas.</p>
+            <p>Brasil</p>
+        </div>
+    </div>
+
+    <div class="rodape-final">
+        © 2026 BloodConnect - Projeto acadêmico
+    </div>
+</footer>
+
+<script src="app.js"></script>
+<script src="instituicao.js"></script>
+
+</body>
+</html>
